@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>CNC Assist — Account and Data Deletion</title>
+<meta name="description" content="How to delete your CNC Assist account and associated data, including instructions for anonymous accounts and Google Play subscriptions.">
+<style>
+  :root { --bg:#0c1421; --card:#111c2e; --fg:#e6edf3; --muted:#9fb0c3; --accent:#2f9bff; --border:#22324a; --danger:#ff7777; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; line-height:1.65; }
+  .wrap { max-width:820px; margin:0 auto; padding:40px 22px 80px; }
+  h1 { font-size:1.9rem; margin:0 0 4px; }
+  h2 { font-size:1.25rem; margin:32px 0 10px; color:#fff; }
+  p, li { color:var(--fg); }
+  a { color:var(--accent); }
+  .muted { color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin:18px 0; }
+  .steps { padding-left:22px; }
+  .steps li { margin:8px 0; }
+  .warning { border-left:3px solid var(--danger); }
+  footer { margin-top:40px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Account and Data Deletion</h1>
+  <p class="muted">CNC Assist · Last updated: December 26, 2026</p>
+
+  <div class="card">
+    <p>You can request deletion of your CNC Assist account even if you have never registered with an email address or password. CNC Assist automatically creates an anonymous backend account so that app features, usage limits and subscription status can work.</p>
+  </div>
+
+  <h2>Option 1: Delete your account in the app</h2>
+  <ol class="steps">
+    <li>Open CNC Assist on the device where you use the app.</li>
+    <li>Open <strong>Settings</strong>.</li>
+    <li>Go to <strong>Account → Delete account &amp; data</strong>.</li>
+    <li>Review the confirmation message and confirm deletion.</li>
+  </ol>
+  <p>The app sends the deletion request to our backend. Once the server confirms deletion, the app signs out the deleted account, clears its supported local app data and starts a new anonymous session so you can continue using CNC Assist.</p>
+
+  <h2>Option 2: Request help by email</h2>
+  <p>If you cannot access the app or the in-app deletion process does not work, email us at <a href="mailto:hamidleo1984@gmail.com?subject=CNC%20Assist%20account%20deletion%20request&body=I%20would%20like%20help%20deleting%20my%20CNC%20Assist%20account%20and%20associated%20data.%0A%0ADevice%20and%20Android%20version%20(if%20known):%0AApp%20version%20(if%20known):%0AAnonymous%20account%20ID%20(if%20available):">hamidleo1984@gmail.com</a> with the subject <strong>CNC Assist account deletion request</strong>. Include your device and app version, and your anonymous account ID if you can access it. Do not send passwords, payment card details or Google account credentials.</p>
+  <p>Because CNC Assist accounts are anonymous and are not linked to an email address, we may need sufficient information to identify the relevant app account before we can process an email request. The in-app deletion option is the most direct method when you can still access the app.</p>
+
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your anonymous Supabase authentication account and associated profile.</li>
+    <li>Account-linked backend records, including stored subscription entitlement and purchase records associated with that account.</li>
+    <li>Supported local app data, including saved calculations, saved analyses and locally stored secure data, when deletion is completed through the app.</li>
+  </ul>
+
+  <h2>Data retained for a limited purpose</h2>
+  <p>As described in the <a href="privacy-policy.html">CNC Assist Privacy Policy</a>, a device hash and the date of each AI request for the current month may be retained without the question text and without a link to the deleted account. This is used to prevent account deletion from resetting the monthly free AI usage limit. These records are removed in a later cleanup after the month ends.</p>
+  <p>Google Play maintains its own purchase and transaction records under Google's policies. Deleting your CNC Assist account does not delete records held independently by Google.</p>
+
+  <h2>Important: cancel Google Play subscriptions separately</h2>
+  <div class="card warning">
+    <p><strong>Deleting your CNC Assist account does not cancel an active Google Play subscription or stop its renewal.</strong> If you have a paid subscription, cancel it separately in Google Play:</p>
+    <p><a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener noreferrer">Open Google Play subscriptions</a></p>
+    <p>Choose CNC Assist and follow Google's cancellation steps. You may need to use the Google account that purchased the subscription.</p>
+  </div>
+
+  <h2>Privacy policy and contact</h2>
+  <p>Read our <a href="privacy-policy.html">Privacy Policy</a> for more information about data processing and retention. For help with an account deletion request, contact <a href="mailto:hamidleo1984@gmail.com">hamidleo1984@gmail.com</a>.</p>
+
+  <footer>© 2026 Emad Leo — CNC Assist. All rights reserved.</footer>
+</main>
+</body>
+</html>
